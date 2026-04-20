@@ -1,0 +1,33 @@
+.home-container {
+  max-width: 500px;
+  margin: 60px auto;
+  padding: 2.5rem;
+  background: #f8fafd;
+  border-radius: 12px;
+  box-shadow: 0 2px 18px rgba(25, 118, 210, 0.08);
+  text-align: center;
+}
+
+.home-container h1 {
+  color: #1976d2;
+  margin-bottom: 1rem;
+}
+
+.home-greeting {
+  color: #333;
+  font-size: 1.1rem;
+  margin-bottom: 1rem;
+}
+
+.home-link {
+  color: #1976d2;
+  text-decoration: none;
+  font-size: 1.05rem;
+  border-bottom: 1px dashed #1976d2;
+  transition: color 0.2s, border-bottom 0.2s;
+}
+
+.home-link:hover {
+  color: #125ea2;
+  border-bottom: 1px solid #125ea2;
+}
